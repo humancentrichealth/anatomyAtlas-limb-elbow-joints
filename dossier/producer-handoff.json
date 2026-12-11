@@ -1,0 +1,616 @@
+{
+  "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+  "license": "CC BY-NC-ND 4.0",
+  "licenseIri": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "job": "LIMB-ELBOW-JOINTS",
+  "jobIds": [
+    "LIMB-ELBOW-JOINTS"
+  ],
+  "assetId": "urn:qualia:anatomy:medical-atlas:limb:adult-reference:female-bilateral-humeroulnar-humeroradial-proximal-distal-radioulnar-annular-and-collateral-ligament-complexes-skl2:r4",
+  "wave": 79,
+  "producer": "w79-p2-limb-elbow-joints-bilateral",
+  "status": "engineering-candidate",
+  "scope": "Independent right and left adult elbow through distal forearm charts. Native paired distal humeri, trochlear notches, capitella and radial heads, collateral and annular tissue, radial/ulnar shafts and interosseous bands, distal sigmoid interval and TFCC. Registered local cuts distinguish the humeroulnar recess, proximal annular clearance and distal radioulnar compartment.",
+  "openScope": [
+    "Synthetic adult female reference charts. Both sides have independent native coordinates and outward winding. Native sections show finite local cartilage and ligament geometry. Regional crop closures bound the section study. Proximal radioulnar clearance borders the elbow complex while the distal articulation is isolated by the interosseous span. Motion measures the stated rigid geometry and sampled small rotations only. Clinically calibrated kinetics, patient dimensions and contact forces are unmeasured. Clinical release is held for qualified review."
+  ],
+  "packageRoot": "C:/github/synth/production/anatomy-wave79/limb-elbow-joints-bilateral-r4",
+  "technicalStatus": "pass",
+  "modelValidationStatus": "pass",
+  "reopenMatch": true,
+  "primarySha256": "99a6aa4cc17e1911b18bf3e19d08a7bab45ffb4526716bad4e05b08c3b973bd5",
+  "targetReviews": {
+    "urn:qualia:anatomy:medical-atlas:limb:adult-reference:female-bilateral-humeroulnar-humeroradial-proximal-distal-radioulnar-annular-and-collateral-ligament-complexes-skl2:r4#bilateral-humeroulnar-trochlear-synovial-cavity": {
+      "side": "right",
+      "compartment": "hinge",
+      "member": "outputs/scored/sagittal-right-true-trochlear-contact-recess.json",
+      "sourceSha256": "86b7f04366690fbeccaa033cec0b05788d8d39fc617060853ebfa6cba2b0d33c",
+      "genuineLumenTriangles": 893,
+      "offTargetComponents": 0,
+      "excludedBoundaryTriangles": 89,
+      "boundaryComparison": {
+        "path": "C:/github/synth/production/anatomy-wave79/limb-elbow-joints-bilateral-r4/release-final-native-i-laterality/topology-and-openings.json",
+        "sha256": "ea62f8e8e6899ce4b87b2b3cfc9a5eff1de60eff319416a7f4f061f857d16624",
+        "bytes": 333971
+      },
+      "counterparts": [
+        {
+          "side": "left",
+          "compartment": "hinge",
+          "member": "outputs/scored/sagittal-left-true-trochlear-contact-recess.json",
+          "sourceSha256": "8e22eb949ae3e9838f237118b5126b70bb9e1e448accd1ea3748dcce3ae044ad",
+          "genuineLumenTriangles": 906,
+          "offTargetComponents": 0,
+          "excludedBoundaryTriangles": 80,
+          "boundaryComparison": {
+            "path": "C:/github/synth/production/anatomy-wave79/limb-elbow-joints-bilateral-r4/release-final-native-i-laterality/topology-and-openings.json",
+            "sha256": "ea62f8e8e6899ce4b87b2b3cfc9a5eff1de60eff319416a7f4f061f857d16624",
+            "bytes": 333971
+          }
+        }
+      ],
+      "mode": "enclosed",
+      "artifacts": [
+        {
+          "path": "C:/github/synth/production/anatomy-wave79/limb-elbow-joints-bilateral-r4/release-final-native-i-laterality/topology-and-openings.json",
+          "sha256": "ea62f8e8e6899ce4b87b2b3cfc9a5eff1de60eff319416a7f4f061f857d16624",
+          "bytes": 333971
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave79/limb-elbow-joints-bilateral-r4/release-final-native-i-laterality/articulation-and-physical-clearance.json",
+          "sha256": "504d120509ec0a11cadb75ece3ab8ffe6a799a4c2c3308f157fb7f05f4cc9370",
+          "bytes": 1053398
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave79/limb-elbow-joints-bilateral-r4/release-final-native-i-laterality/export/scored/sagittal-right-true-trochlear-contact-recess.json",
+          "sha256": "a63a8085fd10508bede675b3e95dc0dba8f1579afc8fecc24f90ec883fcdd87f",
+          "bytes": 1356
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave79/limb-elbow-joints-bilateral-r4/release-final-native-i-laterality/export/sagittal-right-true-trochlear-contact-recess.10d",
+          "sha256": "86b7f04366690fbeccaa033cec0b05788d8d39fc617060853ebfa6cba2b0d33c",
+          "bytes": 273600
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave79/limb-elbow-joints-bilateral-r4/release-final-native-i-laterality/export/sagittal-right-true-trochlear-contact-recess.sdfb",
+          "sha256": "1213d2d55e733e90ae0b769cf73eb2be64680fafd4e178ff6cc31c62c2922e3d",
+          "bytes": 248896
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave79/limb-elbow-joints-bilateral-r4/release-final-native-i-laterality/export/scored/sagittal-left-true-trochlear-contact-recess.json",
+          "sha256": "6a8fea31eb303b9a79d1cbb0d6846b6684a9d648e920e8d3e0c84d1f12288531",
+          "bytes": 1357
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave79/limb-elbow-joints-bilateral-r4/release-final-native-i-laterality/export/sagittal-left-true-trochlear-contact-recess.10d",
+          "sha256": "8e22eb949ae3e9838f237118b5126b70bb9e1e448accd1ea3748dcce3ae044ad",
+          "bytes": 273600
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave79/limb-elbow-joints-bilateral-r4/release-final-native-i-laterality/export/sagittal-left-true-trochlear-contact-recess.sdfb",
+          "sha256": "d1dd74878ebdd3b1345740f6a4cbdfd305cc94aafee0adf710e6cf125b6b89e4",
+          "bytes": 248896
+        }
+      ],
+      "physicalScope": "Each same-frame native cut credits the corresponding compartment only. The distal and proximal regions remain separate along the interosseous forearm."
+    },
+    "urn:qualia:anatomy:medical-atlas:limb:adult-reference:female-bilateral-humeroulnar-humeroradial-proximal-distal-radioulnar-annular-and-collateral-ligament-complexes-skl2:r4#bilateral-proximal-distal-radioulnar-annular-cavity": {
+      "side": "right",
+      "compartment": "proximal",
+      "member": "outputs/scored/axial-right-annular-pivot-clearance.json",
+      "sourceSha256": "c5be2e5aefcd8ac92bec4b4b909e6691082a520e2da1b932b40eeb1cabd7f1a2",
+      "genuineLumenTriangles": 3358,
+      "offTargetComponents": 0,
+      "excludedBoundaryTriangles": 18,
+      "boundaryComparison": {
+        "path": "C:/github/synth/production/anatomy-wave79/limb-elbow-joints-bilateral-r4/release-final-native-i-laterality/topology-and-openings.json",
+        "sha256": "ea62f8e8e6899ce4b87b2b3cfc9a5eff1de60eff319416a7f4f061f857d16624",
+        "bytes": 333971
+      },
+      "counterparts": [
+        {
+          "side": "left",
+          "compartment": "proximal",
+          "member": "outputs/scored/axial-left-annular-pivot-clearance.json",
+          "sourceSha256": "8555a2c56f1d59544e95ef9a4b1b979b996d40d5ce89d3b6cbee3568a0384664",
+          "genuineLumenTriangles": 3363,
+          "offTargetComponents": 0,
+          "excludedBoundaryTriangles": 17,
+          "boundaryComparison": {
+            "path": "C:/github/synth/production/anatomy-wave79/limb-elbow-joints-bilateral-r4/release-final-native-i-laterality/topology-and-openings.json",
+            "sha256": "ea62f8e8e6899ce4b87b2b3cfc9a5eff1de60eff319416a7f4f061f857d16624",
+            "bytes": 333971
+          }
+        },
+        {
+          "side": "right",
+          "compartment": "distal",
+          "member": "outputs/scored/axial-right-distal-radioulnar-tfcc-clearance.json",
+          "sourceSha256": "91cb6cb99391cb1d99b04aba72aff1e303b07258c0dee1cc2ef8ae73d96a827d",
+          "genuineLumenTriangles": 1276,
+          "offTargetComponents": 0,
+          "excludedBoundaryTriangles": 8,
+          "boundaryComparison": {
+            "path": "C:/github/synth/production/anatomy-wave79/limb-elbow-joints-bilateral-r4/release-final-native-i-laterality/topology-and-openings.json",
+            "sha256": "ea62f8e8e6899ce4b87b2b3cfc9a5eff1de60eff319416a7f4f061f857d16624",
+            "bytes": 333971
+          }
+        },
+        {
+          "side": "left",
+          "compartment": "distal",
+          "member": "outputs/scored/axial-left-distal-radioulnar-tfcc-clearance.json",
+          "sourceSha256": "3973e6148ef5d6718e72cf81a3a3ec05d09601cba3c68054c0a54d2bf565ec7c",
+          "genuineLumenTriangles": 1274,
+          "offTargetComponents": 0,
+          "excludedBoundaryTriangles": 8,
+          "boundaryComparison": {
+            "path": "C:/github/synth/production/anatomy-wave79/limb-elbow-joints-bilateral-r4/release-final-native-i-laterality/topology-and-openings.json",
+            "sha256": "ea62f8e8e6899ce4b87b2b3cfc9a5eff1de60eff319416a7f4f061f857d16624",
+            "bytes": 333971
+          }
+        }
+      ],
+      "mode": "enclosed",
+      "artifacts": [
+        {
+          "path": "C:/github/synth/production/anatomy-wave79/limb-elbow-joints-bilateral-r4/release-final-native-i-laterality/topology-and-openings.json",
+          "sha256": "ea62f8e8e6899ce4b87b2b3cfc9a5eff1de60eff319416a7f4f061f857d16624",
+          "bytes": 333971
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave79/limb-elbow-joints-bilateral-r4/release-final-native-i-laterality/articulation-and-physical-clearance.json",
+          "sha256": "504d120509ec0a11cadb75ece3ab8ffe6a799a4c2c3308f157fb7f05f4cc9370",
+          "bytes": 1053398
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave79/limb-elbow-joints-bilateral-r4/release-final-native-i-laterality/export/scored/axial-right-annular-pivot-clearance.json",
+          "sha256": "955150a842c773571d3ae9c652e9dfdb42dc61193ed86d853df2c162d571ee1a",
+          "bytes": 1359
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave79/limb-elbow-joints-bilateral-r4/release-final-native-i-laterality/export/axial-right-annular-pivot-clearance.10d",
+          "sha256": "c5be2e5aefcd8ac92bec4b4b909e6691082a520e2da1b932b40eeb1cabd7f1a2",
+          "bytes": 273344
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave79/limb-elbow-joints-bilateral-r4/release-final-native-i-laterality/export/axial-right-annular-pivot-clearance.sdfb",
+          "sha256": "05ee823f5e1fad23241c4591f828cefc55e2cfabe8bcd291fce74ad4ee0886fa",
+          "bytes": 248896
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave79/limb-elbow-joints-bilateral-r4/release-final-native-i-laterality/export/scored/axial-left-annular-pivot-clearance.json",
+          "sha256": "79a561df71f403b6d1364df3ad05aec3f205faf74f3d9fb45a50de19dc0baf61",
+          "bytes": 1362
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave79/limb-elbow-joints-bilateral-r4/release-final-native-i-laterality/export/axial-left-annular-pivot-clearance.10d",
+          "sha256": "8555a2c56f1d59544e95ef9a4b1b979b996d40d5ce89d3b6cbee3568a0384664",
+          "bytes": 273344
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave79/limb-elbow-joints-bilateral-r4/release-final-native-i-laterality/export/axial-left-annular-pivot-clearance.sdfb",
+          "sha256": "b4a374cbef97340c3eff03282fbe74a5723d29dd647053189a34bd9343d29a80",
+          "bytes": 248896
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave79/limb-elbow-joints-bilateral-r4/release-final-native-i-laterality/export/scored/axial-right-distal-radioulnar-tfcc-clearance.json",
+          "sha256": "535f39c8e6848bb51192cd05d0efb66642c49f66d1156373993e50763695023f",
+          "bytes": 1360
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave79/limb-elbow-joints-bilateral-r4/release-final-native-i-laterality/export/axial-right-distal-radioulnar-tfcc-clearance.10d",
+          "sha256": "91cb6cb99391cb1d99b04aba72aff1e303b07258c0dee1cc2ef8ae73d96a827d",
+          "bytes": 267328
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave79/limb-elbow-joints-bilateral-r4/release-final-native-i-laterality/export/axial-right-distal-radioulnar-tfcc-clearance.sdfb",
+          "sha256": "0c98b47cab12348719bf119e42772dcee49bd47c3198495f8025501676174e68",
+          "bytes": 248896
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave79/limb-elbow-joints-bilateral-r4/release-final-native-i-laterality/export/scored/axial-left-distal-radioulnar-tfcc-clearance.json",
+          "sha256": "d69b3210774dd8929ce2c063f5926427afecd8aa527af98ee7ecc8feb85438fd",
+          "bytes": 1363
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave79/limb-elbow-joints-bilateral-r4/release-final-native-i-laterality/export/axial-left-distal-radioulnar-tfcc-clearance.10d",
+          "sha256": "3973e6148ef5d6718e72cf81a3a3ec05d09601cba3c68054c0a54d2bf565ec7c",
+          "bytes": 267328
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave79/limb-elbow-joints-bilateral-r4/release-final-native-i-laterality/export/axial-left-distal-radioulnar-tfcc-clearance.sdfb",
+          "sha256": "11b2a7e3a5c1f49a666356afc26dd2d149a22d56a587abf0586cce1211baed45",
+          "bytes": 248896
+        }
+      ],
+      "physicalScope": "Each same-frame native cut credits the corresponding compartment only. The distal and proximal regions remain separate along the interosseous forearm."
+    }
+  },
+  "planeReviews": {
+    "coronal-bilateral-elbow-collateral-capsules": {
+      "member": "outputs/controls/coronal-bilateral-elbow-collateral-capsules.json",
+      "reason": "The whole native bilateral chart retains the named anatomical control."
+    },
+    "axial-bilateral-annular-radioulnar-rings": {
+      "member": "outputs/controls/axial-bilateral-annular-radioulnar-rings.json",
+      "reason": "The whole native bilateral chart retains the named anatomical control."
+    },
+    "sagittal-trochlear-olecranon-hinge": {
+      "member": "outputs/controls/sagittal-right-offset-trochlear-olecranon-hinge.json",
+      "reason": "The true regional sagittal plane is at right X=85.4 mm through the hinge and olecranon. Global X=0 and the separately registered left sagittal are retained."
+    }
+  },
+  "artifacts": [
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-elbow-joints-bilateral-r4/selection.json",
+      "sha256": "6251b82149fd017446ce9b5ae1c8a750579065fe56bdd7163a7a6aa4398f1163",
+      "bytes": 7182
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-elbow-joints-bilateral-r4/release-final-native-i-laterality/female-bilateral-humeroulnar-humeroradial-proximal-distal-radioulnar-annular-and-collateral-ligament-complexes-skl2.hmc",
+      "sha256": "862a7851f0644fd03782b36d128615c49767c22eb667ad68785148aee8c35572",
+      "bytes": 14116993
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-elbow-joints-bilateral-r4/release-final-native-i-laterality/strict/female-bilateral-humeroulnar-humeroradial-proximal-distal-radioulnar-annular-and-collateral-ligament-complexes-skl2.hmc",
+      "sha256": "862a7851f0644fd03782b36d128615c49767c22eb667ad68785148aee8c35572",
+      "bytes": 14116993
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-elbow-joints-bilateral-r4/release-final-native-i-laterality/repack.vibe",
+      "sha256": "004882532d3eef697417e396af87d1a5a9c6873d58290d6624ecb5d13db32235",
+      "bytes": 3868
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-elbow-joints-bilateral-r4/release-final-native-i-laterality/preview/review-receipt.json",
+      "sha256": "d60b73f55fc068648313baef38cc3406eeb40b7793a55de9a9c86181213a653b",
+      "bytes": 4078
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-elbow-joints-bilateral-r4/release-final-native-i-laterality/topology-and-openings.json",
+      "sha256": "ea62f8e8e6899ce4b87b2b3cfc9a5eff1de60eff319416a7f4f061f857d16624",
+      "bytes": 333971
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-elbow-joints-bilateral-r4/release-final-native-i-laterality/articulation-and-physical-clearance.json",
+      "sha256": "504d120509ec0a11cadb75ece3ab8ffe6a799a4c2c3308f157fb7f05f4cc9370",
+      "bytes": 1053398
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-elbow-joints-bilateral-r4/release-final-native-i-laterality/semantic-parity.json",
+      "sha256": "0065c8b1a45e6c0a77d2e7f3fa1c350d8b18b7261677f53fe621d9a6de72c773",
+      "bytes": 22151
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-elbow-joints-bilateral-r4/release-final-native-i-laterality/hmc-member-sha256.json",
+      "sha256": "7378d92a74df9238eddd0be424a8ddbd65ad1be3f14f7676095ab0a5d8a33edc",
+      "bytes": 6283
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-elbow-joints-bilateral-r4/release-final-native-i-laterality/native-model-validation-receipt.json",
+      "sha256": "c053059411c930f729e6881b7af520850947798c955855d2a510ea4cd45174ad",
+      "bytes": 5805
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-elbow-joints-bilateral-r4/release-final-native-i-laterality/verify-outputs.log",
+      "sha256": "7d923b81e0c57cf7659578d28bc2266c7a6f81fabea4c9028d6152bb0ed71546",
+      "bytes": 4467
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-elbow-joints-bilateral-r4/release-final-native-i-laterality/strict-reopen.log",
+      "sha256": "b1bed406a5e102b4139d3d8d944daf8877f0a8b1b3e39911c9cd0a94b22c8cf3",
+      "bytes": 746
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-elbow-joints-bilateral-r4/release-final-native-i-laterality/model-parameter-ledger.json",
+      "sha256": "fce5ac592ad872d081c47d00dad8e30b283c45cec2cc9882b45e1140dba6d714",
+      "bytes": 7305
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-elbow-joints-bilateral-r4/release-final-native-i-laterality/preview/front-view-assumed.png",
+      "sha256": "9475af280c8c5855c803e317bf52834ae2db76a67a7ecd36126e6eacb3f86725",
+      "bytes": 303888
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-elbow-joints-bilateral-r4/release-final-native-i-laterality/preview/side-view-assumed.png",
+      "sha256": "d1db676b29bbd81f058553aaa7a515ea92955a7ddb4cbb3fcf60088cb7d62a7e",
+      "bytes": 150859
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-elbow-joints-bilateral-r4/release-final-native-i-laterality/preview/three-quarter-view-assumed.png",
+      "sha256": "918a5b4161f7e61d3d83b231a6dfb2aab0937f0f7389196e975ccd4cb361ac37",
+      "bytes": 324061
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-elbow-joints-bilateral-r4/release-final-native-i-laterality/export/female-bilateral-humeroulnar-humeroradial-proximal-distal-radioulnar-annular-and-collateral-ligament-complexes-skl2.10d",
+      "sha256": "99a6aa4cc17e1911b18bf3e19d08a7bab45ffb4526716bad4e05b08c3b973bd5",
+      "bytes": 601792
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-elbow-joints-bilateral-r4/release-final-native-i-laterality/export/female-bilateral-humeroulnar-humeroradial-proximal-distal-radioulnar-annular-and-collateral-ligament-complexes-skl2.sdfb",
+      "sha256": "48785d1e0f62e09568a210dad7ef5232941f75259fec37616d5bcb6eaf40ba09",
+      "bytes": 280000
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-elbow-joints-bilateral-r4/release-final-native-i-laterality/export/controls/axial-bilateral-annular-radioulnar-rings.json",
+      "sha256": "24dafcc6543a91e5b8506446a6f03a22012620259404f28fddbf19d00c0a3838",
+      "bytes": 1328
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-elbow-joints-bilateral-r4/release-final-native-i-laterality/export/controls/coronal-bilateral-elbow-collateral-capsules.json",
+      "sha256": "44a4392f295b2cadda5923f9c90e21cbfd17e163696699de1139e0c00b6c4d3b",
+      "bytes": 1325
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-elbow-joints-bilateral-r4/release-final-native-i-laterality/export/controls/sagittal-left-offset-trochlear-olecranon-hinge.json",
+      "sha256": "21f869e1149a33658f2e090f2f5002c318a64a2f7e21e19540a6d0c3fa19cb1a",
+      "bytes": 1329
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-elbow-joints-bilateral-r4/release-final-native-i-laterality/export/controls/sagittal-right-offset-trochlear-olecranon-hinge.json",
+      "sha256": "190c769b115e1cb8815093d358bc5f1c5f4faf10099a6ffc702988da7008235c",
+      "bytes": 1332
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-elbow-joints-bilateral-r4/release-final-native-i-laterality/export/controls/sagittal-trochlear-olecranon-hinge.json",
+      "sha256": "dae4c607bb45c39001af219fe1ab20c67eb6ae401f362454f46a9cc6ce317870",
+      "bytes": 674
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-elbow-joints-bilateral-r4/release-final-native-i-laterality/export/authoring/whole.vibe",
+      "sha256": "e887966cf1c5f6876384398fdb22e3b9f137f6e57f7a89e8f0907a19084e660a",
+      "bytes": 1123179
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-elbow-joints-bilateral-r4/release-final-native-i-laterality/export/sagittal-left-true-trochlear-contact-recess.10d",
+      "sha256": "8e22eb949ae3e9838f237118b5126b70bb9e1e448accd1ea3748dcce3ae044ad",
+      "bytes": 273600
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-elbow-joints-bilateral-r4/release-final-native-i-laterality/export/sagittal-left-true-trochlear-contact-recess.sdfb",
+      "sha256": "d1dd74878ebdd3b1345740f6a4cbdfd305cc94aafee0adf710e6cf125b6b89e4",
+      "bytes": 248896
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-elbow-joints-bilateral-r4/release-final-native-i-laterality/export/scored/sagittal-left-true-trochlear-contact-recess.json",
+      "sha256": "6a8fea31eb303b9a79d1cbb0d6846b6684a9d648e920e8d3e0c84d1f12288531",
+      "bytes": 1357
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-elbow-joints-bilateral-r4/release-final-native-i-laterality/export/authoring/hinge-left.vibe",
+      "sha256": "17d2634abb66031be48678d96bc01d2eccbf9942f0e2a5e5aed4f9bfca42af39",
+      "bytes": 77408
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-elbow-joints-bilateral-r4/release-final-native-i-laterality/export/sagittal-right-true-trochlear-contact-recess.10d",
+      "sha256": "86b7f04366690fbeccaa033cec0b05788d8d39fc617060853ebfa6cba2b0d33c",
+      "bytes": 273600
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-elbow-joints-bilateral-r4/release-final-native-i-laterality/export/sagittal-right-true-trochlear-contact-recess.sdfb",
+      "sha256": "1213d2d55e733e90ae0b769cf73eb2be64680fafd4e178ff6cc31c62c2922e3d",
+      "bytes": 248896
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-elbow-joints-bilateral-r4/release-final-native-i-laterality/export/scored/sagittal-right-true-trochlear-contact-recess.json",
+      "sha256": "a63a8085fd10508bede675b3e95dc0dba8f1579afc8fecc24f90ec883fcdd87f",
+      "bytes": 1356
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-elbow-joints-bilateral-r4/release-final-native-i-laterality/export/authoring/hinge-right.vibe",
+      "sha256": "b20007ff42449b1d77e2d625369cdad3ca7cd9c9302cf021086ef705dca811a8",
+      "bytes": 73317
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-elbow-joints-bilateral-r4/release-final-native-i-laterality/export/axial-left-annular-pivot-clearance.10d",
+      "sha256": "8555a2c56f1d59544e95ef9a4b1b979b996d40d5ce89d3b6cbee3568a0384664",
+      "bytes": 273344
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-elbow-joints-bilateral-r4/release-final-native-i-laterality/export/axial-left-annular-pivot-clearance.sdfb",
+      "sha256": "b4a374cbef97340c3eff03282fbe74a5723d29dd647053189a34bd9343d29a80",
+      "bytes": 248896
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-elbow-joints-bilateral-r4/release-final-native-i-laterality/export/scored/axial-left-annular-pivot-clearance.json",
+      "sha256": "79a561df71f403b6d1364df3ad05aec3f205faf74f3d9fb45a50de19dc0baf61",
+      "bytes": 1362
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-elbow-joints-bilateral-r4/release-final-native-i-laterality/export/authoring/proximal-left.vibe",
+      "sha256": "b1522e6397b47de29852e83a75fcefc15d9b98f08d9025eff90b692e82c23542",
+      "bytes": 35304
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-elbow-joints-bilateral-r4/release-final-native-i-laterality/export/axial-right-annular-pivot-clearance.10d",
+      "sha256": "c5be2e5aefcd8ac92bec4b4b909e6691082a520e2da1b932b40eeb1cabd7f1a2",
+      "bytes": 273344
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-elbow-joints-bilateral-r4/release-final-native-i-laterality/export/axial-right-annular-pivot-clearance.sdfb",
+      "sha256": "05ee823f5e1fad23241c4591f828cefc55e2cfabe8bcd291fce74ad4ee0886fa",
+      "bytes": 248896
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-elbow-joints-bilateral-r4/release-final-native-i-laterality/export/scored/axial-right-annular-pivot-clearance.json",
+      "sha256": "955150a842c773571d3ae9c652e9dfdb42dc61193ed86d853df2c162d571ee1a",
+      "bytes": 1359
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-elbow-joints-bilateral-r4/release-final-native-i-laterality/export/authoring/proximal-right.vibe",
+      "sha256": "d8fcf409fdf5b840e3d61cf57d706811d6396f948bf5f4e4ce4153e63d17f900",
+      "bytes": 32147
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-elbow-joints-bilateral-r4/release-final-native-i-laterality/export/axial-left-distal-radioulnar-tfcc-clearance.10d",
+      "sha256": "3973e6148ef5d6718e72cf81a3a3ec05d09601cba3c68054c0a54d2bf565ec7c",
+      "bytes": 267328
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-elbow-joints-bilateral-r4/release-final-native-i-laterality/export/axial-left-distal-radioulnar-tfcc-clearance.sdfb",
+      "sha256": "11b2a7e3a5c1f49a666356afc26dd2d149a22d56a587abf0586cce1211baed45",
+      "bytes": 248896
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-elbow-joints-bilateral-r4/release-final-native-i-laterality/export/scored/axial-left-distal-radioulnar-tfcc-clearance.json",
+      "sha256": "d69b3210774dd8929ce2c063f5926427afecd8aa527af98ee7ecc8feb85438fd",
+      "bytes": 1363
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-elbow-joints-bilateral-r4/release-final-native-i-laterality/export/authoring/distal-left.vibe",
+      "sha256": "2dbc3509a99e874a17063501798e70a5b55cbd2df9e49fa37e4b24c4edd79309",
+      "bytes": 37506
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-elbow-joints-bilateral-r4/release-final-native-i-laterality/export/axial-right-distal-radioulnar-tfcc-clearance.10d",
+      "sha256": "91cb6cb99391cb1d99b04aba72aff1e303b07258c0dee1cc2ef8ae73d96a827d",
+      "bytes": 267328
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-elbow-joints-bilateral-r4/release-final-native-i-laterality/export/axial-right-distal-radioulnar-tfcc-clearance.sdfb",
+      "sha256": "0c98b47cab12348719bf119e42772dcee49bd47c3198495f8025501676174e68",
+      "bytes": 248896
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-elbow-joints-bilateral-r4/release-final-native-i-laterality/export/scored/axial-right-distal-radioulnar-tfcc-clearance.json",
+      "sha256": "535f39c8e6848bb51192cd05d0efb66642c49f66d1156373993e50763695023f",
+      "bytes": 1360
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-elbow-joints-bilateral-r4/release-final-native-i-laterality/export/authoring/distal-right.vibe",
+      "sha256": "ca9fef66d32ae503032e56a44919489aceb8135c6bb32d31cb1617e92cec54c6",
+      "bytes": 34782
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-elbow-joints-bilateral-r4/release-final-native-i-laterality/export/left-annular-ulnar-attachments.10d",
+      "sha256": "969badea7f7167c942c65bba7149238e41d3c82e89b4c8c7a7fa058006256765",
+      "bytes": 5824
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-elbow-joints-bilateral-r4/release-final-native-i-laterality/export/authoring/attachment-left.vibe",
+      "sha256": "f99c7645dbd6a974c487b9022b0931f95d506c2cae3b3997308bd482a1b0a369",
+      "bytes": 10072
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-elbow-joints-bilateral-r4/release-final-native-i-laterality/export/right-annular-ulnar-attachments.10d",
+      "sha256": "bc88ecc15adcaf053fa8dc66307408075983489649c0bfba54924c02e2199813",
+      "bytes": 5824
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-elbow-joints-bilateral-r4/release-final-native-i-laterality/export/authoring/attachment-right.vibe",
+      "sha256": "6d6c3fc0d12b98d53ec454b79192974956471057fc4e9b9d8287cc6a6cbb36a8",
+      "bytes": 9724
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-elbow-joints-bilateral-r4/release-final-native-i-laterality/export/element.n3",
+      "sha256": "6a268afd05d7827b50c470725ef2a27708884e4332cb45fbff1f528cb7be6939",
+      "bytes": 39032
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-elbow-joints-bilateral-r4/release-final-native-i-laterality/export/element.shacl.ttl",
+      "sha256": "2cedbdb9f9978a6f9202a79937f2dddf6a7971696c3dc67afa5bc4219eb7841c",
+      "bytes": 909
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-elbow-joints-bilateral-r4/release-final-native-i-laterality/export/element.rules.n3",
+      "sha256": "6055a854786632550a7d6fa9ad76a1f3bdf87d3811afc767b772b113b50925e7",
+      "bytes": 608
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-elbow-joints-bilateral-r4/release-final-native-i-laterality/export/element.shex",
+      "sha256": "5a8bb88c0aca9cdcaa56ad7a4cd8f665b2b1698f9855ed6cccda239105402fbf",
+      "bytes": 318
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-elbow-joints-bilateral-r4/release-final-native-i-laterality/export/manifest.q42.yaml",
+      "sha256": "d6e96f49d4a9923a7ab0af2c2086070567abce6cce7b341f4c82ade63b57200b",
+      "bytes": 854
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-elbow-joints-bilateral-r4/release-final-native-i-laterality/export/element.q42",
+      "sha256": "2221de7d37bc1dc80b41c9fd1b203310e02c9a90db06dcf0d95beb28b72fb80a",
+      "bytes": 10129
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-elbow-joints-bilateral-r4/release-final-native-i-laterality/export/female-bilateral-humeroulnar-humeroradial-proximal-distal-radioulnar-annular-and-collateral-ligament-complexes-skl2.q42",
+      "sha256": "9ecd0b85fa49c926b0aacd2a42e565f86a2caf22c9cb8e82211f4d712c87d4ad",
+      "bytes": 10129
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-elbow-joints-bilateral-r4/release-final-native-i-laterality/export/topology-and-openings.json",
+      "sha256": "ea62f8e8e6899ce4b87b2b3cfc9a5eff1de60eff319416a7f4f061f857d16624",
+      "bytes": 333971
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-elbow-joints-bilateral-r4/release-final-native-i-laterality/export/articulation-and-physical-clearance.json",
+      "sha256": "504d120509ec0a11cadb75ece3ab8ffe6a799a4c2c3308f157fb7f05f4cc9370",
+      "bytes": 1053398
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-elbow-joints-bilateral-r4/author.py",
+      "sha256": "cc5a0f0c36231dd3168e64b834fb2d030aa6b5fc232bc20f5a49170e2cd8a416",
+      "bytes": 26010
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-elbow-joints-bilateral-r4/native_helpers.py",
+      "sha256": "067e7528a8a1bac8d91d0f966ed7327ef82c61f4baefaed574fd3431f28f3f79",
+      "bytes": 24568
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-elbow-joints-bilateral-r4/signed_fields.py",
+      "sha256": "0350885eac3810de80955f7c8e0abe6984ec6f10f536617840417391fa5b82c0",
+      "bytes": 6592
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-elbow-joints-bilateral-r4/physical.py",
+      "sha256": "1b39a6605d0fa67a7e3c8a374bf872a276a6864f6189abb452b060ef053cd1e9",
+      "bytes": 9499
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-elbow-joints-bilateral-r4/package-laterality.py",
+      "sha256": "5835e57d2ac1dbc9c0b78fe595eebd532c709bb7c97098e217761627045816a5",
+      "bytes": 21050
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-elbow-joints-bilateral-r4/cap_geometry.py",
+      "sha256": "355f77bbd43515db83a0240ab4cbf9704f8d19c89f7664dba019d529744fcbfd",
+      "bytes": 8817
+    },
+    {
+      "path": "C:/github/anatomy/working/medical-atlas/production-wave-78/active-release.json",
+      "sha256": "7e25393988fe3a071861abe3d6d6efa6f444985f70eafeb7b8c2bfd887f32dfe",
+      "bytes": 996453
+    },
+    {
+      "path": "C:/github/anatomy/working/medical-atlas/production-wave-78/evidence/packages/female-right-humeroulnar-radioulnar-annular-ligament-skl2-r3/female-right-humeroulnar-radioulnar-annular-ligament-skl2.10d",
+      "sha256": "117db993885b2e4ba8221985f65985f47b2cb83211e6f1f4147d4c12e367296b",
+      "bytes": 376128
+    },
+    {
+      "path": "C:/github/anatomy/working/medical-atlas/production-wave-78/evidence/packages/female-right-humeroulnar-radioulnar-annular-ligament-skl2-r3/female-right-humeroulnar-radioulnar-annular-ligament-skl2.hmc",
+      "sha256": "72e9802add870ffa18317a100c9c6a8e3f297ab3735004f8b4fa06fffe55286a",
+      "bytes": 1919681
+    },
+    {
+      "path": "C:/github/anatomy/working/medical-atlas/production-wave-78/evidence/packages/female-right-humeroulnar-radioulnar-annular-ligament-skl2-r3/female-right-humeroulnar-radioulnar-annular-ligament-skl2.sdfb",
+      "sha256": "22235c7cfbba8f27e70380bcf4a2a977e33cc962dac2efb8d8650c42012eb197",
+      "bytes": 314560
+    },
+    {
+      "path": "C:/github/anatomy/working/medical-atlas/production-wave-78/evidence/packages/female-right-humeroulnar-radioulnar-annular-ligament-skl2-r3/element.q42",
+      "sha256": "5246772491e27347e2e8397942ec1be658e5741da0218286f51541e2d79adb3e",
+      "bytes": 5560
+    },
+    {
+      "path": "C:/github/anatomy/working/medical-atlas/production-wave-78/evidence/packages/female-right-humeroulnar-radioulnar-annular-ligament-skl2-r3/female-right-humeroulnar-radioulnar-annular-ligament-skl2.q42",
+      "sha256": "5246772491e27347e2e8397942ec1be658e5741da0218286f51541e2d79adb3e",
+      "bytes": 5560
+    },
+    {
+      "path": "C:/github/anatomy/working/medical-atlas/production-wave-79-dispatch/wave-roster.json",
+      "sha256": "f53b6493a9eb74a0f6cbef77382fb6492b31617c6036f6290e0c6f78d2f81167",
+      "bytes": 14127
+    }
+  ]
+}

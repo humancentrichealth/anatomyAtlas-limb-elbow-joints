@@ -1,0 +1,38 @@
+{
+  "schema": "humancentrichealth.emf-chromophore-fit/v4",
+  "slug": "humerus_bone",
+  "tissue_profile": "skeletal",
+  "surface_rgba_textures_stored": 0,
+  "emf_field_kind": "0x0100",
+  "spectral_domain_nm": [
+    380.0,
+    780.0
+  ],
+  "observed_d65_reference_stats": {
+    "mean_srgb_for_jakob_uplift_only": [
+      0.7064,
+      0.655,
+      0.5631
+    ],
+    "p10_srgb": [
+      0.4706,
+      0.4118,
+      0.3216
+    ],
+    "p90_srgb": [
+      0.8902,
+      0.8549,
+      0.7765
+    ]
+  },
+  "chromophore_volume_fractions": {
+    "oxyhemoglobin_fraction": 0.1607,
+    "deoxyhemoglobin_fraction": 0.0257,
+    "bilirubin_biliverdin_fraction": 0.0404,
+    "hydroxyapatite_mineral_fraction": 0.603,
+    "melanin_lipofuscin_fraction": 0.1028,
+    "water_collagen_scattering_fraction": 0.4112
+  },
+  "optical_ior": 1.56,
+  "subsurface_mean_free_path_mm": 0.85
+}

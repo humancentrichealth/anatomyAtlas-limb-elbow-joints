@@ -1,0 +1,9 @@
+{
+  "job": "LIMB-ELBOW-JOINTS",
+  "assetId": "urn:qualia:anatomy:medical-atlas:limb:adult-reference:female-bilateral-humeroulnar-humeroradial-proximal-distal-radioulnar-annular-and-collateral-ligament-complexes-skl2:r4",
+  "status": "reviewed-engineering-representative",
+  "clinicalRelease": "held-pending-qualified-review",
+  "scope": "Independent right and left adult elbow through distal forearm charts. Native paired distal humeri, trochlear notches, capitella and radial heads, collateral and annular tissue, radial/ulnar shafts and interosseous bands, distal sigmoid interval and TFCC. Registered local cuts distinguish the humeroulnar recess, proximal annular clearance and distal radioulnar compartment.",
+  "openScope": "Synthetic adult female reference charts. Both sides have independent native coordinates and outward winding. Native sections show finite local cartilage and ligament geometry. Regional crop closures bound the section study. Proximal radioulnar clearance borders the elbow complex while the distal articulation is isolated by the interosseous span. Motion measures the stated rigid geometry and sampled small rotations only. Clinically calibrated kinetics, patient dimensions and contact forces are unmeasured. Clinical release is held for qualified review.",
+  "sourceWaveDir": "C:\\github\\synth\\production\\anatomy-wave79\\limb-elbow-joints-bilateral-r4"
+}

@@ -1,0 +1,15 @@
+from pathlib import Path
+p=Path("cap_geometry.py")
+s=p.read_text().replace('def section_caps(path, plane):','def section_caps(path, plane, polarity=1):').replace('s=[sample(c) for c in cells]','s=[polarity*sample(c) for c in cells]')
+s=s.replace('def cap_centroid_filter(field,mesh,plane):','def cap_centroid_filter(field,mesh,plane,polarity=1):')
+s=s.replace('centroids=section_caps(field,plane)','centroids=section_caps(field,plane,polarity)')
+s=s.replace('    return len(centroids),genuine','    if polarity==-1:\n        genuine=sum(sum(inside(p,loop) for loop in loops)%2==1 for p in coords)\n    return len(centroids),genuine')
+p.write_text(s)
+p=Path("package.py")
+s=p.read_text()
+s=s.replace('''        contour=h.cut_contours''','''        replayed_walls,genuine_walls=cap_centroid_filter(field,leaf,plane,polarity=-1)
+        assert genuine_walls>=200 and genuine_walls<=raw["wallTriangles"],(kind,side,replayed_walls,genuine_walls,raw["wallTriangles"])
+        contour=h.cut_contours''')
+s=s.replace('''genuineLumenTriangles=genuine,excludedBoundaryTriangles=count-genuine)''','''genuineLumenTriangles=genuine,excludedBoundaryTriangles=count-genuine,
+                                  rawReplayedTissueTriangles=replayed_walls,genuineTissueCentroids=genuine_walls)''')
+p.write_text(s)
